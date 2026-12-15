@@ -1,0 +1,12 @@
+column,expected_type,description
+customer_id,Integer,Unique customer identifier
+tenure_months,Integer,Number of months the customer has subscribed
+monthly_fee,Numeric,Monthly subscription fee in INR
+monthly_orders_30d,Integer,Number of orders in the last 30 days
+days_since_last_login,Integer,Days since the customer's most recent login
+support_tickets_30d,Integer,Support tickets raised in the last 30 days
+payment_failures_30d,Integer,Failed payment attempts in the last 30 days
+auto_renew,Binary,"1 = enabled, 0 = disabled"
+plan_type,Category,"Basic, Standard, or Premium subscription"
+region,Category,Customer region
+churn_30d,Binary target,"1 = churned within 30 days, 0 = did not churn"
